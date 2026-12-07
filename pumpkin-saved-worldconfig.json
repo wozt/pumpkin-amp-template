@@ -1612,5 +1612,69 @@
         "DefaultValue": "https://discord.gg/pumpkin",
         "EnumValues": {},
         "IncludeInCommandLine": false
+    },
+    {
+        "Category": "Minecraft:stadia_controller",
+        "Subcategory": "World Border:language:9",
+        "Keywords": "world,border,worldborder",
+        "IncludeInCommandLine": false,
+        "DisplayName": "Force World Border On Startup",
+        "Description": "When enabled, apply the configured center and diameter at every startup. When disabled, restore saved in-game changes; configured values are defaults for unsaved dimensions.",
+        "FieldName": "world_border_override_on_start",
+        "ParamFieldName": "world.world_border.override_on_start",
+        "InputType": "checkbox",
+        "DefaultValue": "false",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "Category": "Minecraft:stadia_controller",
+        "Subcategory": "World Border:language:9",
+        "Keywords": "world,border,worldborder",
+        "IncludeInCommandLine": false,
+        "DisplayName": "World Border Diameter",
+        "Description": "Diameter in blocks, not radius. Applies to all dimensions as startup defaults.",
+        "FieldName": "world_border_diameter",
+        "ParamFieldName": "world.world_border.diameter",
+        "InputType": "number",
+        "DefaultValue": "59999968",
+        "EnumValues": {},
+        "MinValue": "0",
+        "MaxValue": "59999970",
+        "Suffix": "blocks"
+    },
+    {
+        "Category": "Minecraft:stadia_controller",
+        "Subcategory": "World Border:language:9",
+        "Keywords": "world,border,worldborder",
+        "IncludeInCommandLine": false,
+        "DisplayName": "World Border Center X",
+        "Description": "Center X in blocks.",
+        "FieldName": "world_border_center_x",
+        "ParamFieldName": "world.world_border.center_x",
+        "InputType": "number",
+        "DefaultValue": "0",
+        "EnumValues": {},
+        "MinValue": "-29999984",
+        "MaxValue": "29999984",
+        "Suffix": "blocks"
+    },
+    {
+        "Category": "Minecraft:stadia_controller",
+        "Subcategory": "World Border:language:9",
+        "Keywords": "world,border,worldborder",
+        "IncludeInCommandLine": false,
+        "DisplayName": "World Border Center Z",
+        "Description": "Center Z in blocks.",
+        "FieldName": "world_border_center_z",
+        "ParamFieldName": "world.world_border.center_z",
+        "InputType": "number",
+        "DefaultValue": "0",
+        "EnumValues": {},
+        "MinValue": "-29999984",
+        "MaxValue": "29999984",
+        "Suffix": "blocks"
     }
 ]
